@@ -1,4 +1,4 @@
-package nl.jqno.equalsverifier.integration.valueobjects;
+package nl.jqno.equalsverifier.integration.valueobjects.smoketests;
 
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
