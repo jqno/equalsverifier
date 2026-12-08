@@ -60,6 +60,11 @@ public class ValueClassTest {
                 .isInstanceOf(AssertionError.class);
     }
 
+    @Test
+    void succeed_whenClassContainsValueClass() {
+        EqualsVerifier.forClass(Container.class).verify();
+    }
+
     static value class SimpleValue {
         private final int i;
         private final String s;
@@ -212,6 +217,24 @@ public class ValueClassTest {
         @Override
         public int hashCode() {
             return i;
+        }
+    }
+
+    static final class Container {
+        private final SimpleValue v;
+
+        public Container(SimpleValue v) {
+            this.v = v;
+        }
+
+        @Override
+        public boolean equals(Object obj) {
+            return obj instanceof Container other && Objects.equals(v, other.v);
+        }
+
+        @Override
+        public int hashCode() {
+            return Objects.hashCode(v);
         }
     }
 }
