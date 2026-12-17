@@ -14,6 +14,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Initial support for Java 28 value classes (preview feature).
+
 ## [4.5.2] - 2026-08-27
 
 ### Fixed
