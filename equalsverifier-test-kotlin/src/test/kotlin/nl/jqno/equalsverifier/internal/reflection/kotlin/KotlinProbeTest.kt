@@ -75,7 +75,7 @@ class KotlinProbeTest {
     assertThat(actual).contains(
       TypeTag(
         Lazy::class.java,
-        TypeTag(List::class.java, TypeTag(List::class.java, TypeTag(Int::class.java)))
+        TypeTag(List::class.java, TypeTag(List::class.java, TypeTag(Integer::class.java)))
       )
     )
   }
