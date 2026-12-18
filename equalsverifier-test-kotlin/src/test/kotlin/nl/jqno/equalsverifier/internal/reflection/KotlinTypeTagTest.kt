@@ -19,7 +19,7 @@ class KotlinTypeTagTest {
     assertThat(actual).isEqualTo(
       TypeTag(
         Lazy::class.java,
-        TypeTag(List::class.java, TypeTag(List::class.java, TypeTag(Int::class.java)))
+        TypeTag(List::class.java, TypeTag(List::class.java, TypeTag(Integer::class.java)))
       )
     )
   }
