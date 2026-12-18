@@ -4,6 +4,7 @@ import static nl.jqno.equalsverifier.internal.reflection.Util.classForName;
 
 import java.lang.reflect.*;
 import java.util.*;
+import java.util.Collections;
 
 import nl.jqno.equalsverifier.internal.exceptions.EqualsVerifierInternalBugException;
 import nl.jqno.equalsverifier.internal.reflection.kotlin.KotlinProbe;
@@ -176,7 +177,7 @@ public final record TypeTag(Class<?> type, List<TypeTag> genericTypes) {
             TypeTag tag = enclosingType.genericTypes().get(i);
             lookup.put(name, tag);
         }
-        return lookup;
+        return Collections.unmodifiableMap(lookup);
     }
 
     /**

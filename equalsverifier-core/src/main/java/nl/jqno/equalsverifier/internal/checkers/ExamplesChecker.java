@@ -4,6 +4,7 @@ import static nl.jqno.equalsverifier.internal.util.Assert.*;
 import static nl.jqno.equalsverifier.internal.util.Rethrow.rethrow;
 
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.List;
 import java.util.Objects;
 
@@ -60,7 +61,7 @@ public class ExamplesChecker<T> implements Checker {
         var result = new ArrayList<Tuple<T>>();
         result.add(new Tuple<>(subjectCreator.plain(), subjectCreator.plain(), null));
         result.add(new Tuple<>(subjectCreator.withAllFieldsChanged(), subjectCreator.withAllFieldsChanged(), null));
-        return result;
+        return Collections.unmodifiableList(result);
     }
 
     private void checkPreconditions() {
