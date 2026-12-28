@@ -152,8 +152,6 @@ class ReflexivityTest {
                 return false;
             ReflexivityBrokenOnNullFields other = (ReflexivityBrokenOnNullFields) obj;
             if (a == null) {
-                if (other.a != null)
-                    return false;
                 // The following line was added to cause equals to be broken on reflexivity.
                 return false;
             }

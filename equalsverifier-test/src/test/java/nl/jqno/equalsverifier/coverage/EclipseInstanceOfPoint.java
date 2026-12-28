@@ -8,6 +8,7 @@ import nl.jqno.equalsverifier_testhelpers.types.Color;
  * <p>
  * Settings: - Use 'instanceof' to compare types: true - Use blocks in 'if' statements: true
  */
+// CHECKSTYLE OFF: SimplifyBooleanReturn
 public final class EclipseInstanceOfPoint {
 
     private final int x;

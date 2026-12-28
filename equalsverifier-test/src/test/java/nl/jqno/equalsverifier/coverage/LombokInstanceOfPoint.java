@@ -19,6 +19,7 @@ import nl.jqno.equalsverifier_testhelpers.types.Color;
 // }
 // CHECKSTYLE OFF: LocalFinalVariableName
 // CHECKSTYLE OFF: NeedBraces
+// CHECKSTYLE OFF: SimplifyBooleanReturn
 public final class LombokInstanceOfPoint {
 
     private final int x;

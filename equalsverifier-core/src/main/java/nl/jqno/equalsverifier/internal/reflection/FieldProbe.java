@@ -188,9 +188,6 @@ public final class FieldProbe {
         if (field.isSynthetic() && !KotlinScreen.isSyntheticKotlinDelegate(field)) {
             return false;
         }
-        if (isFinal() && isStatic()) {
-            return false;
-        }
-        return true;
+        return !(isFinal() && isStatic());
     }
 }
