@@ -9,6 +9,7 @@ import nl.jqno.equalsverifier_testhelpers.types.Color;
  * Settings: - Accept subclasses as parameter to equals() method: false
  */
 // CHECKSTYLE OFF: NeedBraces
+// CHECKSTYLE OFF: SimplifyBooleanReturn
 public final class IntelliJGetClassPoint {
 
     private final int y;

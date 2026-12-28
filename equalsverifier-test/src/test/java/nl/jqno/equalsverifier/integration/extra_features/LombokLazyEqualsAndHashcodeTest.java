@@ -8,6 +8,7 @@ import org.junit.jupiter.api.Test;
 // CHECKSTYLE OFF: LocalFinalVariableName
 // CHECKSTYLE OFF: MemberName
 // CHECKSTYLE OFF: NeedBraces
+// CHECKSTYLE OFF: SimplifyBooleanReturn
 
 class LombokLazyEqualsAndHashcodeTest {
 

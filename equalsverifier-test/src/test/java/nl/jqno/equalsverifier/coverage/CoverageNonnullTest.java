@@ -6,6 +6,7 @@ import org.junit.jupiter.api.Test;
 
 // CHECKSTYLE OFF: LocalFinalVariableName
 // CHECKSTYLE OFF: NeedBraces
+// CHECKSTYLE OFF: SimplifyBooleanReturn
 
 class CoverageNonnullTest {
 
